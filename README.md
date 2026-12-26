@@ -2,23 +2,6 @@ Karachi Housing Finder (Assignment 2)
 
 An end-to-end Python data engineering and analytics app for "Karachi Housing Finder", built with "pandas", "NumPy", "SQLite", "Matplotlib/Seaborn", and "Streamlit". It cleans messy property listings into a repeatable SQLite database, supports SQL join exploration, ranks homes with a min-max-scaled Euclidean matcher, and provides honest exploratory data analysis (EDA) charts.
 
-Project Structure:
-
-Assignment2/
-├── app.py                     # 4-view Streamlit UI
-├── housing_service.py         # ETL pipeline, SQLite queries, and similarity matcher
-├── README.md
-├── .gitignore
-├── data/
-│   ├── raw/
-│   │   ├── areas.csv          # Reference Karachi neighborhoods & zones
-│   │   └── listings_raw.csv   # Untouched raw listings input
-│   └── cleaned/
-│       ├── karachi_housing.db # SQLite DB (areas & listings tables)
-│       └── quality_report.json
-└── tests/
-    └── test_housing.py        # Assignment pytest suite
-
 Key Features:
 Repeatable ETL (run_housing_etl):
 
